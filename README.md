@@ -6,11 +6,12 @@ A Power BI data analytics project exploring the out-of-school children situation
 
 Dashboard Preview
 
-"Out-of-School Children Dashboard" (./Screenshot%20%2817%29.png)
+![Out-of-School Children Dashboard](./Screenshot%20%2817%29.png)
 
-"Out-of-School Children Dashboard" (./Screenshot%20%2818%29.png)
+![Out-of-School Children Dashboard](./Screenshot%20%2818%29.png)
 
-"Out-of-School Children Dashboard" (./Screenshot%20%2819%29.png)
+![Out-of-School Children Dashboard](./Screenshot%20%2819%29.png)
+
 
 Project Objective
 
